@@ -185,6 +185,16 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
 @media(max-width:980px){.vgrid{grid-template-columns:repeat(3,1fr);}}
 @media(max-width:560px){.vgrid{grid-template-columns:repeat(2,1fr);gap:10px;}.lgrid{grid-template-columns:1fr;}}
 
+/* HELP */
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.offer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:30px 26px;display:flex;flex-direction:column;gap:12px;}
+.offer h3{font-size:1.2rem;font-weight:800;line-height:1.25;letter-spacing:-.2px;}
+.offer p{color:var(--gray);font-size:.92rem;}
+.offer .proof{font-size:.76rem;font-weight:600;color:var(--ink);background:var(--blue-soft);border-radius:8px;padding:8px 12px;}
+.offer .btn{margin-top:auto;text-align:center;}
+.hire{margin-top:22px;text-align:center;font-size:.92rem;color:var(--gray);}
+.hire a{color:var(--blue-dark);font-weight:700;border-bottom:1.5px solid currentColor;}
+@media(max-width:980px){.offers{grid-template-columns:1fr;}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s;}
 .reveal.in{opacity:1;transform:none;}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}html{scroll-behavior:auto;}.card,.tile,.moment img{transition:none;}}
@@ -242,10 +252,10 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
   <div class="hero-text">
     <div class="eyebrow">Program &amp; Project Manager &nbsp;|&nbsp; PMP Certified</div>
     <h1>I turn complex programs into <span>working systems.</span></h1>
-    <p class="lead">Communities, events and partnerships, run with structure and measured by results.</p>
+    <p class="lead">I run programs and communities, and build AI systems that keep projects on track.</p>
     <div class="btns">
       <a href="#work" class="btn btn-p">See my work</a>
-      <a href="#contact" class="btn btn-s">Get in touch</a>
+      <a href="#help" class="btn btn-s">How I can help</a>
     </div>
   </div>
   <div class="hero-photo">
@@ -261,6 +271,38 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
     <div class="stat"><b>5+ yrs</b><span>program and project delivery</span></div>
   </div>
 </div>
+
+<section id="help">
+  <div class="wrap">
+    <div class="sec-eyebrow reveal">Work with me</div>
+    <div class="sec-title reveal">How I can <span>help</span></div>
+    <p class="sec-sub reveal">Three ways organisations and teams work with me.</p>
+    <div class="offers">
+      <div class="offer reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.3c3 0 5.5 2 5.5 5.2"/></svg></div>
+        <h3>Run your program or community</h3>
+        <p>I plan, staff and deliver programs and communities from start to finish, with budgets, partners and reporting that hold up.</p>
+        <div class="proof">Proof: built a 14,000-member community</div>
+        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=Program%20or%20community%20management">Let's talk about this</a>
+      </div>
+      <div class="offer reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
+        <h3>Build your project system with AI</h3>
+        <p>I set up milestone tracking, reporting and automation, so your team always knows where a project stands.</p>
+        <div class="proof">Proof: built and launched PMBuddy</div>
+        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=AI%20project%20system">Let's talk about this</a>
+      </div>
+      <div class="offer reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div>
+        <h3>Events and partnerships</h3>
+        <p>Hackathons, advocacy programs and sponsor deals, planned and delivered on time and on budget.</p>
+        <div class="proof">Proof: 1,000+ person hackathon, partners like GIZ and Wema Bank</div>
+        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=Events%20or%20partnerships">Let's talk about this</a>
+      </div>
+    </div>
+    <p class="hire reveal">Hiring for a full-time role? <a href="https://linkedin.com/in/deborahakpokighe" target="_blank" rel="noopener">See my experience on LinkedIn</a> or <a href="mailto:Akpodeborah@gmail.com?subject=Role%20enquiry">email me</a>.</p>
+  </div>
+</section>
 
 <section class="alt" id="moments">
   <div class="wrap">
@@ -392,7 +434,7 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
 </section>
 
 <div class="open">
-  <div class="wrap"><b>Open to</b><span>Program and project management roles</span><span>&middot;</span><span>Community and partnerships work</span><span>&middot;</span><span>Freelance projects</span></div>
+  <div class="wrap"><b>Open to</b><span>Full-time program and project roles</span><span>&middot;</span><span>Project and consulting work</span><span>&middot;</span><span>Partnerships and speaking</span></div>
 </div>
 
 <section class="contact" id="contact">
