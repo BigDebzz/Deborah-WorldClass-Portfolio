@@ -115,7 +115,7 @@ section.alt{background:var(--deep);}
 /* PMBUDDY */
 .pm{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
 .pm-vis{aspect-ratio:16/10;border-radius:16px;background:linear-gradient(135deg,#FCE3DB,#F8CDBB);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex-direction:column;overflow:hidden;}
-.pm-vis img{width:100%;height:100%;object-fit:cover;object-position:top;}
+.pm-vis img{width:100%;height:100%;object-fit:cover;object-position:center;}
 .pm-vis b{font-size:3rem;font-weight:800;color:var(--blue);letter-spacing:-1px;}
 .pm-vis span{color:var(--gray);font-size:.85rem;}
 .pm h2{font-size:2rem;font-weight:800;letter-spacing:-.5px;line-height:1.2;margin-bottom:14px;}
@@ -305,8 +305,7 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
   <div class="wrap">
     <div class="pm">
       <div class="pm-vis reveal">
-        <!-- Swap this for a PMBuddy screenshot: <img src="images/pmbuddy.jpg" alt="PMBuddy"> -->
-        <b>PMBuddy</b><span>AI project management</span>
+        <img src="images/pmbuddy.jpg" alt="PMBuddy project dashboard" loading="lazy">
       </div>
       <div class="reveal">
         <div class="eyebrow">Product I built</div>
