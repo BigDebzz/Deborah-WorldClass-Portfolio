@@ -206,6 +206,14 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
 .endorse{max-width:640px;margin:0 auto;text-align:center;font-size:.98rem;font-style:italic;}
 .endorse small{display:block;font-style:normal;font-size:.8rem;color:var(--gray);margin-top:8px;}
 @media(max-width:760px){.path{grid-template-columns:1fr;}.about p.story{font-size:1.02rem;}}
+.agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.acard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,border-color .25s;}
+.acard:hover{transform:translateY(-4px);border-color:var(--blue);}
+.acard h3{font-size:1.05rem;font-weight:700;line-height:1.35;}
+.acard p{color:var(--gray);font-size:.86rem;}
+.acard .more{margin-top:auto;}
+@media(max-width:980px){.agrid{grid-template-columns:1fr 1fr;}}
+@media(max-width:620px){.agrid{grid-template-columns:1fr;}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s;}
 .reveal.in{opacity:1;transform:none;}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}html{scroll-behavior:auto;}.card,.tile,.moment img{transition:none;}}
@@ -263,7 +271,7 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
   <div class="hero-text">
     <div class="eyebrow">State Program Manager, 3MTT FCT &nbsp;|&nbsp; PMP Certified</div>
     <h1>I turn complex programs into <span>working systems.</span></h1>
-    <p class="lead">I run programs and communities, and build AI systems that keep projects on track.</p>
+    <p class="lead">I manage projects and programs, build communities, and create AI systems that keep the work on track.</p>
     <div class="btns">
       <a href="#work" class="btn btn-p">See my work</a>
       <a href="#help" class="btn btn-s">How I can help</a>
@@ -303,25 +311,25 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
     <p class="sec-sub reveal">Three ways organisations and teams work with me.</p>
     <div class="offers">
       <div class="offer reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/></svg></div>
+        <h3>Project management and coordination</h3>
+        <p>I plan and run your project from kickoff to close: timelines, budgets, risks, stakeholders and reporting.</p>
+        <div class="proof">Proof: PMP certified, delivered a 1,000+ person hackathon on time and on budget</div>
+        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=Project%20management%20and%20coordination">Let's talk about this</a>
+      </div>
+      <div class="offer reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.3c3 0 5.5 2 5.5 5.2"/></svg></div>
-        <h3>Run your program or community</h3>
-        <p>I plan, staff and deliver programs and communities from start to finish, with budgets, partners and reporting that hold up.</p>
-        <div class="proof">Proof: built a 14,000-member community</div>
-        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=Program%20or%20community%20management">Let's talk about this</a>
+        <h3>Programs, community and partnerships</h3>
+        <p>I build and run programs and communities, bring in partners and sponsors, and deliver the events around them.</p>
+        <div class="proof">Proof: 14,000+ fellows in FCT, partners like GIZ and Wema Bank</div>
+        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=Programs%2C%20community%20and%20partnerships">Let's talk about this</a>
       </div>
       <div class="offer reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div>
-        <h3>Build your project system with AI</h3>
-        <p>I set up milestone tracking, reporting and automation, so your team always knows where a project stands.</p>
+        <h3>AI systems for your projects</h3>
+        <p>I set up milestone tracking, reporting and automation, so your team always knows where things stand.</p>
         <div class="proof">Proof: built and launched PMBuddy</div>
-        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=AI%20project%20system">Let's talk about this</a>
-      </div>
-      <div class="offer reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div>
-        <h3>Events and partnerships</h3>
-        <p>Hackathons, advocacy programs and sponsor deals, planned and delivered on time and on budget.</p>
-        <div class="proof">Proof: 1,000+ person hackathon, partners like GIZ and Wema Bank</div>
-        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=Events%20or%20partnerships">Let's talk about this</a>
+        <a class="btn btn-p" href="mailto:Akpodeborah@gmail.com?subject=AI%20systems%20for%20projects">Let's talk about this</a>
       </div>
     </div>
     <p class="hire reveal">Hiring for a full-time role? <a href="https://linkedin.com/in/deborahakpokighe" target="_blank" rel="noopener">See my experience on LinkedIn</a>, <a href="mailto:Akpodeborah@gmail.com?subject=Role%20enquiry">email me</a> or <a href="mailto:Akpodeborah@gmail.com?subject=CV%20request&body=Hi%20Deborah%2C%0D%0A%0D%0APlease%20could%20you%20send%20me%20your%20CV%3F%0D%0A%0D%0AMy%20name%3A%20%0D%0ACompany%3A%20">request my CV</a>.</p>
@@ -425,7 +433,7 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
   <div class="wrap">
     <div class="sec-eyebrow reveal">Writing &amp; videos</div>
     <div class="sec-title reveal">Learn from <span>my content</span></div>
-    <p class="sec-sub reveal">Short videos on project management, PMP and working in tech.</p>
+    <p class="sec-sub reveal">Videos and posts on project management, community and AI at work.</p>
     <div class="vtabs" role="tablist">
       <button class="vtab" role="tab" aria-selected="true" data-tab="videos">Videos</button>
       <button class="vtab" role="tab" aria-selected="false" data-tab="articles">Articles</button>
@@ -435,8 +443,16 @@ dialog::backdrop{background:rgba(27,27,27,.6);backdrop-filter:blur(3px);}
       <div class="vmore"><a class="btn btn-p" href="https://youtube.com/@digitaldebz1" target="_blank" rel="noopener">Watch more on YouTube &rarr;</a></div>
     </div>
     <div id="tab-articles" hidden>
-      <div class="soon"><h3>Articles are on the way</h3><p>I'm writing about project management, community building and AI at work. Follow along on LinkedIn for the first ones.</p>
-      <a class="btn btn-p" href="https://linkedin.com/in/deborahakpokighe" target="_blank" rel="noopener">Follow on LinkedIn</a></div>
+      <!-- TO ADD AN ARTICLE: copy an acard block, change the link, tag, title and teaser. Substack guide goes here when ready. -->
+      <div class="agrid">
+      <a class="acard" href="https://www.linkedin.com/feed/update/urn:li:activity:7513859948204847104/" target="_blank" rel="noopener"><div class="tag">Community</div><h3>A drop in numbers is never just a drop</h3><p>When webinar attendance fell, I asked the people who had stopped coming. The real answer was the schedule.</p><span class="more">Read on LinkedIn &rarr;</span></a>
+      <a class="acard" href="https://www.linkedin.com/feed/update/urn:li:activity:7512786936219148288/" target="_blank" rel="noopener"><div class="tag">Data</div><h3>Data is only as valuable as the decisions it drives</h3><p>Why I am learning SQL as a program manager: to read the numbers myself and tell the story behind them.</p><span class="more">Read on LinkedIn &rarr;</span></a>
+      <a class="acard" href="https://www.linkedin.com/feed/update/urn:li:activity:7510653183246045185/" target="_blank" rel="noopener"><div class="tag">AI</div><h3>Nine months of vibe coding: my honest tool breakdown</h3><p>The stack I use to build PMBuddy and my own AI agent, and what each tool taught me.</p><span class="more">Read on LinkedIn &rarr;</span></a>
+      <a class="acard" href="https://www.linkedin.com/feed/update/urn:li:activity:7499008800750739458/" target="_blank" rel="noopener"><div class="tag">Project management</div><h3>What building PMBuddy taught me about technical project management</h3><p>When other people are involved, everything has to be intentional. It is really about system thinking.</p><span class="more">Read on LinkedIn &rarr;</span></a>
+      <a class="acard" href="https://www.linkedin.com/feed/update/urn:li:activity:7514238183614767104/" target="_blank" rel="noopener"><div class="tag">Community</div><h3>Sharing opportunities is not forwarding links</h3><p>How one fellow who almost did not apply ended up with three internships and two remote jobs.</p><span class="more">Read on LinkedIn &rarr;</span></a>
+      <a class="acard" href="https://www.linkedin.com/feed/update/urn:li:activity:7306235576125431811/" target="_blank" rel="noopener"><div class="tag">Events</div><h3>Over 80 women, and what an unforgettable experience</h3><p>Hosting International Women&rsquo;s Day for the 3MTT FCT community, with GIZ and the Swiss Agency for Development and Cooperation.</p><span class="more">Read on LinkedIn &rarr;</span></a>
+      </div>
+      <div class="vmore"><a class="btn btn-p" href="https://linkedin.com/in/deborahakpokighe/recent-activity/all/" target="_blank" rel="noopener">More posts on LinkedIn &rarr;</a></div>
     </div>
   </div>
 </section>
